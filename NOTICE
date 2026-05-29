@@ -1,0 +1,18 @@
+Channel Dispute Workbench
+Copyright (c) 2024
+
+This project includes third-party open source software:
+
+Frontend Dependencies:
+- React (MIT License)
+- TypeScript (Apache License 2.0)
+- Vite (MIT License)
+- Mantine (MIT License)
+
+Backend Dependencies:
+- Go (BSD 3-Clause License)
+- Gin (MIT License)
+- GORM (MIT License)
+- PostgreSQL (PostgreSQL License)
+
+For complete license information, please refer to the respective project repositories.
